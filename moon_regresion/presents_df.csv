@@ -178,7 +178,7 @@ present_id,collection_id,model_id,background_id,symbol_id,present_num,image_url,
 223,47,3162,35,52,1,generated_ceb98aadc5c44c828dd5e7fb1adf8ab6.png,"2026-04-29 15:11:03.734437",0,NULL,1,1
 224,94,6095,79,665,1,generated_b9981b6e98694c6ab252110e2b37fe07.png,"2026-04-29 15:55:03.984308",0,1000-7?,1,1
 225,1,20,11,614,12,generated_dd6975b03a494b91b355a37932ceff80.png,"2026-04-29 16:11:30.619529",0,NULL,1,3
-226,12,NULL,NULL,NULL,2,cookie_heart,"2026-04-29 16:08:16.564093",0,NULL,0,3
+226,12,688,46,149,2,generated_ea58ed68bebf4c009e60b27a5bd7f7f2.png,"2026-05-08 14:32:18.244421",0,NULL,1,3
 227,107,6909,60,225,3,generated_f672fce723e74d438b74dd1819a0a06d.png,"2026-04-29 16:45:20.902597",0,Ы,1,20
 228,27,1715,34,147,1,generated_d6515b8bfa8f44c0adab1868da19c39d.png,"2026-04-29 16:45:16.217361",0,NULL,1,1
 229,70,4615,33,226,1,generated_716d1faded98433594be8c17e0f11cea.png,"2026-04-29 16:47:22.271507",0,NULL,1,1
@@ -237,3 +237,4 @@ present_id,collection_id,model_id,background_id,symbol_id,present_num,image_url,
 282,17,1152,11,346,3,generated_7d2915605cbe49f3b35022f2a97d780c.png,"2026-05-06 15:39:20.486610",0,NULL,1,21
 283,17,1170,26,470,4,generated_b69d8708952f472aabefd823ad91a88b.png,"2026-05-06 15:39:28.248916",0,NULL,1,21
 284,17,1166,12,350,5,generated_1aea579dd54d4cba8baba9c390fd8c84.png,"2026-05-06 15:39:24.196465",0,NULL,1,21
+285,2,91,2,33,9,generated_5fc6eaaebff345fa8a3e84f075abb342.png,"2026-05-08 15:35:05.350175",0,NULL,0,21
