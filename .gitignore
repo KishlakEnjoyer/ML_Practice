@@ -2,3 +2,4 @@ collections.csv
 presents.csv
 transactions.csv
 venv311/
+*.csv
